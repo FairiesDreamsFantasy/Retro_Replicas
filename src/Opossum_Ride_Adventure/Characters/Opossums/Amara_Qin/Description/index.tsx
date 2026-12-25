@@ -1,0 +1,1 @@
+export const description = "Amara Qin is a majestic, white-furred female opossum with intense blue eyes and striking pink accents on her nose, ears, and flexible winding tail. Standing tall with an upright head perched gracefully on top of her neck, she combines celestial beauty with supreme balance to ride through the Manor gardens.";

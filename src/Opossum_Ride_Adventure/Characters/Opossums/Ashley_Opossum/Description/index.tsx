@@ -1,0 +1,1 @@
+export const description = "Ashley is a vibrant, golden-yellow opossum with striking light green eyes and fiery red-orange inner ears. She possesses an incredibly sturdy 38-inch body frame, measuring 7 feet and 4 inches from shoulders to tail base. Ashley's reliable poise and robust posture make her perfect for traversing rocky garden walkways.";

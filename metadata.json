@@ -1,0 +1,8 @@
+{
+  "name": "Opossum Ride Adventure",
+  "description": "A high-fidelity POV riding simulation where you explore diverse worlds on the back of an elegant opossum, dodging unpredictable moose and monkeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
